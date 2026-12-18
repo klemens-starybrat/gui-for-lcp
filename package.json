@@ -16,14 +16,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/klemens-st/gui-for-lcp.git"
+    "url": "git+https://github.com/klemens-starybrat/gui-for-lcp.git"
   },
   "author": "Klemens Starybrat",
   "license": "GPL-3.0-or-later",
   "bugs": {
-    "url": "https://github.com/klemens-st/gui-for-lcp/issues"
+    "url": "https://github.com/klemens-starybrat/gui-for-lcp/issues"
   },
-  "homepage": "https://github.com/klemens-st/gui-for-lcp#readme",
+  "homepage": "https://github.com/klemens-starybrat/gui-for-lcp#readme",
   "devDependencies": {
     "@babel/core": "^7.15.4",
     "@babel/preset-env": "^7.15.4",

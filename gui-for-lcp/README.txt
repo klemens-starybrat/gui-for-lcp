@@ -67,7 +67,7 @@ Below is a list of shortcode creator's sections together with corresponding shor
 ==Development==
 
 GUI for List Category Posts is open source software. You can find the
-development version of the plugin on [Github](https://github.com/klemens-st/gui-for-lcp).
+development version of the plugin on [Github](https://github.com/klemens-starybrat/gui-for-lcp).
 
 All suggestions and contributions are welcome :) Fork it, read the respository's
 readme and start helping with the development!
@@ -77,7 +77,7 @@ This is a very early version of GUI for List Category Posts so users' feedback i
 ==Support the plugin==
 
 If you have found this plugin useful and would like to support its further development please consider
-[sponsoring it on GitHub](https://github.com/sponsors/klemens-st/) or [donating on PayPal](https://www.paypal.com/donate?hosted_button_id=BX4TN5Z4MSX52) :)
+[sponsoring it on GitHub](https://github.com/sponsors/klemens-starybrat/) or [donating on PayPal](https://www.paypal.com/donate?hosted_button_id=BX4TN5Z4MSX52) :)
 
 ==User Support==
 

@@ -1,5 +1,5 @@
-![CI](https://github.com/klemens-st/gui-for-lcp/actions/workflows/main.yml/badge.svg)
-![CodeQL](https://github.com/klemens-st/gui-for-lcp/actions/workflows/codeql-analysis.yml/badge.svg)
+![CI](https://github.com/klemens-starybrat/gui-for-lcp/actions/workflows/main.yml/badge.svg)
+![CodeQL](https://github.com/klemens-starybrat/gui-for-lcp/actions/workflows/codeql-analysis.yml/badge.svg)
 
 # GUI for List Category Posts
 
@@ -14,7 +14,7 @@ Production releases are available on the [plugin's page in WordPress.org plugin 
 
 Please use the [WordPress support forum](https://wordpress.org/support/plugin/gui-for-lcp/)
 for **user support** and any **questions about how to use the plugin**.
-[Github issues](https://github.com/klemens-st/gui-for-lcp/issues) should only be used for **bug reports**,
+[Github issues](https://github.com/klemens-starybrat/gui-for-lcp/issues) should only be used for **bug reports**,
 **feature requests** and other code-related topics.
 
 ## Getting Started
@@ -98,12 +98,12 @@ phpcs -p
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](https://github.com/klemens-st/gui-for-lcp/blob/master/.github/CONTRIBUTING.md)
+Please read [CONTRIBUTING.md](https://github.com/klemens-starybrat/gui-for-lcp/blob/master/.github/CONTRIBUTING.md)
 for details on the process for submitting pull requests.
 
 ## Versioning
 
-I use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/klemens-st/gui-for-lcp/tags). 
+I use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/klemens-starybrat/gui-for-lcp/tags). 
 
 ## License
 
